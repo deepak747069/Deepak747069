@@ -1,16 +1,25 @@
-## Hi there 👋
+# Hi, I'm Deepak Soni 👋  
+### Embedded Linux Engineer | IoT & Automation | Raspberry Pi | ESP32 | Multi-Camera Imaging
 
-<!--
-**deepak747069/Deepak747069** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm an Embedded Linux Engineer with 3+ years of real-world experience building complete industrial devices:
+- Multi-camera diamond testing machines
+- High-accuracy automation & counting systems
+- IoT fleet infrastructure for 50–100+ devices
+- Bluetooth/ESP32 embedded systems
+- Raspberry Pi GPIO, motors, sensors, lighting control
 
-Here are some ideas to get you started:
+### 🔧 Technologies I Work With
+- Embedded Linux, Raspberry Pi
+- ESP32, Bluetooth SPP/BLE
+- Python, Flask, OpenCV
+- GPIO, PWM, motors, sensors
+- Multi-camera imaging
+- IoT OTA + heartbeat servers
+- Automation & robotics
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🌍 Open to Work
+UAE | Germany | Netherlands | Canada
+
+### 📫 Reach me at:
+📧 **deepak747069@gmail.com**  
+📞 **+91 74706 92756**
