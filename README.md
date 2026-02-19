@@ -18,7 +18,7 @@ I'm an Embedded Linux Engineer with 3+ years of real-world experience building c
 - Automation & robotics
 
 ### 🌍 Open to Work
-UAE | Germany | Netherlands | Canada
+INDIA | UAE | Germany | Netherlands | Canada
 
 ### 📫 Reach me at:
 📧 **deepak747069@gmail.com**  
